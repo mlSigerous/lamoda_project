@@ -1,0 +1,25 @@
+# Версии из ноутбука v4.4 (Python 3.12.12)
+catboost==1.2.10
+featuretools==1.31.0
+jinja2==3.1.6
+joblib==1.6.0
+lightgbm==4.6.0
+lime==0.2.0.1
+matplotlib==3.11.2
+numba==0.68.1
+numexpr==2.9.0
+numpy==1.26.4
+pandas==2.1.4
+pyarrow==18.1.0
+scikit-image==0.23.2
+scikit-learn==1.9.1
+scipy==1.11.4
+setuptools==80.10.2
+shap==0.46.0
+threadpoolctl==3.8.0
+tsfresh==0.20.2
+woodwork==0.31.0
+
+# Инструменты запуска, проверенные отдельно на Python 3.12.16
+ipython==9.19.1
+jupyterlab==4.6.7
