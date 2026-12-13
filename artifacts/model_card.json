@@ -1,0 +1,20 @@
+{
+  "target": "buy_rate = mean(shipped) по заказу",
+  "test_period": [
+    "2022-01-01",
+    "2022-03-18"
+  ],
+  "n_test_orders": 59192,
+  "cascade_weight": 0.4620238766172254,
+  "rmse": 0.34832797798341253,
+  "mae": 0.2820973570968633,
+  "brier": 0.18142206010299053,
+  "seed": 42,
+  "features": 425,
+  "saved_models": [
+    "direct_lgbm.joblib — прямой LightGBM",
+    "cascade_classifier.joblib — первая ступень каскада",
+    "cascade_regressor.joblib — вторая ступень каскада"
+  ],
+  "legacy_branch": "сохранена только как прогнозы legacy_predictions.parquet"
+}
